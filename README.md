@@ -6,8 +6,8 @@ Small web app that serves `hello world` in an nginx container.
 
 Pushing to `main` runs the GitHub Actions workflow and publishes these images:
 
-- `ghcr.io/rb-inf/ipam-cleanup:latest`
-- `ghcr.io/rb-inf/ipam-cleanup:<commit-sha>`
+- `ghcr.io/pinzgauner/ipam-cleanup:latest`
+- `ghcr.io/pinzgauner/ipam-cleanup:<commit-sha>`
 
 The image supports `linux/amd64` and `linux/arm64`.
 
@@ -25,10 +25,10 @@ The app will be available at `http://SYNOLOGY-IP:8080`.
 ### Container Manager, manual setup
 
 1. Open **Container Manager** > **Registry**.
-2. Select **Add** and enter `ghcr.io/rb-inf/ipam-cleanup:latest`.
+2. Select **Add** and enter `ghcr.io/pinzgauner/ipam-cleanup:latest`.
 3. Download the image.
 4. Open **Container** > **Create**.
-5. Select `ghcr.io/rb-inf/ipam-cleanup:latest`.
+5. Select `ghcr.io/pinzgauner/ipam-cleanup:latest`.
 6. Name the container `ipam-cleanup`.
 7. Add a port mapping:
    - Local port: `8080`

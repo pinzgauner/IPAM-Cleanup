@@ -34,5 +34,5 @@ jobs:
           platforms: linux/amd64,linux/arm64
           push: true
           tags: |
-            ghcr.io/rb-inf/ipam-cleanup:latest
-            ghcr.io/rb-inf/ipam-cleanup:${{ github.sha }}
+            ghcr.io/pinzgauner/ipam-cleanup:latest
+            ghcr.io/pinzgauner/ipam-cleanup:${{ github.sha }}

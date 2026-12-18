@@ -1,6 +1,6 @@
 services:
   hello-world:
-    image: ghcr.io/rb-inf/ipam-cleanup:latest
+    image: ghcr.io/pinzgauner/ipam-cleanup:latest
     container_name: ipam-cleanup
     ports:
       - "8080:80"
